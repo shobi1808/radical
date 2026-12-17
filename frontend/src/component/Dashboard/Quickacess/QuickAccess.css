@@ -1,0 +1,85 @@
+.quick-access-card {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  min-height: 100px;
+  padding: 16px;
+  background-color: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  text-align: left;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.quick-access-card:hover {
+  border-color: #2563eb;
+  transform: translateY(-3px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+}
+
+.quick-access-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  min-width: 44px;
+  border-radius: 10px;
+  font-size: 22px;
+}
+
+.quick-access-icon.blue {
+  background-color: #eff6ff;
+  color: #2563eb;
+}
+
+.quick-access-icon.purple {
+  background-color: #f5f3ff;
+  color: #7c3aed;
+}
+
+.quick-access-icon.green {
+  background-color: #f0fdf4;
+  color: #16a34a;
+}
+
+.quick-access-icon.orange {
+  background-color: #fff7ed;
+  color: #ea580c;
+}
+
+.quick-access-content {
+  flex: 1;
+  min-width: 0;
+}
+
+.quick-access-content h6 {
+  margin-bottom: 5px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #14243d;
+}
+
+.quick-access-content p {
+  margin-bottom: 0;
+  font-size: 12px;
+  color: #64748b;
+}
+
+.quick-access-arrow {
+  font-size: 16px;
+  color: #94a3b8;
+}
+
+.quick-access-card:hover .quick-access-arrow {
+  color: #2563eb;
+}
+
+@media (max-width: 576px) {
+  .quick-access-card {
+    min-height: 85px;
+    padding: 14px;
+  }
+}

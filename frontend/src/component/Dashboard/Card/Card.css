@@ -1,0 +1,29 @@
+.dashboard-stat-card {
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+}
+
+.dashboard-stat-card .card-body {
+  padding: 20px;
+}
+
+.dashboard-stat-card p {
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.dashboard-stat-card h3 {
+  color: #14243d;
+  font-weight: 600;
+}
+
+.dashboard-stat-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  min-width: 48px;
+  border-radius: 10px;
+  font-size: 24px;
+}

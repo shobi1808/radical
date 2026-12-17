@@ -1,0 +1,121 @@
+/* Pagination Container */
+
+.custom-pagination {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 15px;
+  padding: 16px 0 4px;
+  border-top: 1px solid #e2e8f0;
+  margin-top: 15px;
+}
+
+/* Entries Dropdown */
+
+.pagination-entries {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  color: #64748b;
+}
+
+.pagination-entries .form-select {
+  width: 70px;
+  border-color: #cbd5e1;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+.pagination-entries .form-select:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+}
+
+/* Showing Entries Information */
+
+.pagination-info {
+  font-size: 13px;
+  color: #64748b;
+}
+
+/* Pagination Buttons */
+
+.custom-pagination .pagination {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+}
+
+.custom-pagination .page-link {
+  min-width: 34px;
+  height: 34px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #e2e8f0;
+  border-radius: 6px !important;
+  color: #475569;
+  background-color: #ffffff;
+  font-size: 13px;
+  transition: all 0.2s ease;
+}
+
+/* Hover Effect */
+
+.custom-pagination .page-link:hover {
+  background-color: #eff6ff;
+  border-color: #2563eb;
+  color: #2563eb;
+}
+
+/* Active Page */
+
+.custom-pagination .page-item.active .page-link {
+  background-color: #2563eb;
+  border-color: #2563eb;
+  color: #ffffff;
+}
+
+/* Disabled Buttons */
+
+.custom-pagination .page-item.disabled .page-link {
+  background-color: #f8fafc;
+  color: #cbd5e1;
+  border-color: #e2e8f0;
+  cursor: not-allowed;
+}
+
+/* Focus Effect */
+
+.custom-pagination .page-link:focus {
+  box-shadow: none;
+}
+
+.custom-pagination .page-link:focus-visible {
+  outline: 2px solid #2563eb;
+  outline-offset: 2px;
+}
+
+/* Mobile Responsive */
+
+@media (max-width: 767.98px) {
+
+  .custom-pagination {
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+  }
+
+  .pagination-info {
+    text-align: center;
+  }
+
+  .custom-pagination .pagination {
+    justify-content: center;
+  }
+
+}

@@ -1,0 +1,80 @@
+.staff-form-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(15, 23, 42, 0.35);
+  backdrop-filter: blur(3px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1060;
+  padding: 16px;
+}
+
+.staff-form-card {
+  width: 100%;
+  max-width: 650px;
+  max-height: 90vh;
+  overflow-y: auto;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 15px 45px rgba(0, 0, 0, 0.15);
+}
+
+.staff-form-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px 24px;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.staff-form-body {
+  padding: 24px;
+}
+
+.staff-form-body .form-label {
+  font-size: 14px;
+  font-weight: 500;
+  margin-bottom: 8px;
+}
+
+.staff-form-body .form-control {
+  height: 44px;
+  padding: 10px 12px;
+  font-size: 14px;
+  margin-bottom: 10px;
+}
+
+.staff-form-footer {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  padding: 16px 24px;
+  border-top: 1px solid #e5e7eb;
+}
+
+.swal2-container {
+  z-index: 9999 !important;
+}
+
+@media (max-width: 767.98px) {
+  .staff-form-card {
+    max-width: 450px;
+  }
+
+  .staff-form-header {
+    padding: 16px;
+  }
+
+  .staff-form-body {
+    padding: 16px;
+  }
+
+  .staff-form-footer {
+    padding: 14px 16px;
+  }
+
+  .staff-form-body .form-control {
+    height: 42px;
+  }
+}

@@ -1,0 +1,27 @@
+.staff-table {
+  white-space: nowrap;
+  font-size: 14px;
+  margin-bottom: 0;
+}
+
+.staff-table th,
+.staff-table td {
+  padding: 14px 12px;
+  vertical-align: middle;
+}
+
+.staff-table th {
+  font-weight: 600;
+  color: #334155;
+}
+
+@media (max-width: 767.98px) {
+  .staff-table {
+    font-size: 13px;
+  }
+
+  .staff-table th,
+  .staff-table td {
+    padding: 10px;
+  }
+}

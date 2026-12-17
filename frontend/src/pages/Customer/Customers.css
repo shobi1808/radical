@@ -1,0 +1,20 @@
+.customers-page {
+  padding: 24px;
+  min-width: 0;
+}
+
+.customer-list-card {
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+}
+
+@media (max-width: 576px) {
+  .customers-page {
+    padding: 12px;
+  }
+
+  .customer-list-card .card-body {
+    padding: 12px;
+  }
+}

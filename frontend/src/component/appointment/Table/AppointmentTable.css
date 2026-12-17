@@ -1,0 +1,27 @@
+.appointment-table {
+  white-space: nowrap;
+  font-size: 14px;
+  margin-bottom: 0;
+}
+
+.appointment-table th,
+.appointment-table td {
+  padding: 14px 12px;
+  vertical-align: middle;
+}
+
+.appointment-table th {
+  font-weight: 600;
+  color: #334155;
+}
+
+@media (max-width: 767.98px) {
+  .appointment-table {
+    font-size: 13px;
+  }
+
+  .appointment-table th,
+  .appointment-table td {
+    padding: 10px;
+  }
+}

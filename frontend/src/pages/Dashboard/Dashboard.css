@@ -1,0 +1,14 @@
+.dashboard-page {
+  padding: 24px;
+}
+
+.dashboard-page h3 {
+  color: #14243d;
+  font-weight: 600;
+}
+
+@media (max-width: 576px) {
+  .dashboard-page {
+    padding: 12px;
+  }
+}

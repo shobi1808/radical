@@ -1,0 +1,28 @@
+.appointment-filters {
+  margin-bottom: 20px;
+}
+
+.appointment-filters .form-label {
+  font-size: 14px;
+  font-weight: 500;
+  color: #334155;
+  margin-bottom: 8px;
+}
+
+.appointment-filters .form-control,
+.appointment-filters .form-select {
+  height: 40px;
+  font-size: 14px;
+}
+
+.clear-filter-btn {
+  height: 40px;
+  font-size: 14px;
+  white-space: nowrap;
+}
+
+@media (max-width: 767.98px) {
+  .clear-filter-btn {
+    width: 100%;
+  }
+}

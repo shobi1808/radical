@@ -1,0 +1,57 @@
+.appointment-calendar-wrapper {
+  width: 100%;
+}
+
+.appointment-calendar-wrapper .react-datepicker__input-container {
+  width: 100%;
+}
+
+.appointment-calendar-input {
+  width: 100%;
+  height: 44px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.appointment-calendar-wrapper .react-datepicker__view-calendar-icon input {
+  padding: 10px 12px 10px 35px;
+}
+
+.appointment-calendar-wrapper .react-datepicker__calendar-icon {
+  top: 50%;
+  transform: translateY(-50%);
+  color: #64748b;
+  padding: 0 10px;
+}
+
+.appointment-calendar {
+  font-family: Arial, sans-serif;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+}
+
+.appointment-calendar .react-datepicker__header {
+  background-color: #f4f6fa;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.appointment-calendar .react-datepicker__day--selected,
+.appointment-calendar .react-datepicker__day--keyboard-selected {
+  background-color: #2563eb;
+  color: #ffffff;
+}
+
+.appointment-calendar
+.react-datepicker__time-container
+.react-datepicker__time
+.react-datepicker__time-box
+ul.react-datepicker__time-list
+li.react-datepicker__time-list-item--selected {
+  background-color: #2563eb;
+  color: #ffffff;
+}
+
+.react-datepicker-popper {
+  z-index: 1100;
+}

@@ -1,0 +1,11 @@
+.search-option-name {
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.search-option-details {
+  font-size: 11px;
+  margin-top: 3px;
+  opacity: 0.8;
+  overflow-wrap: anywhere;
+}
